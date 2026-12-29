@@ -63,6 +63,14 @@ Master/
 
 The tree above describes the expected layout. Runtime data may be stored outside the repository by configuring the environment variables described below.
 
+<p align="center">
+  <img src="ClassData_Evaluation/ClassData_prediction_mosaic.png" width="100%">
+</p>
+
+<p align="center">
+  <i>YOLO-based learner behavior detection and tracking results.</i>
+</p>
+
 ## Installation
 
 Open PowerShell in the repository directory:
